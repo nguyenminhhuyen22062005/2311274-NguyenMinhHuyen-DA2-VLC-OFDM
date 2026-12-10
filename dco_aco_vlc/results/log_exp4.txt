@@ -1,0 +1,13 @@
+
+===== EXP4: PAPR =====
+  L=1 DCO_bipolar  PAPR trung binh =  9.01 dB, PAPR@1e-3 = 12.81 dB
+  L=1 DCO_biased   PAPR trung binh =  6.27 dB, PAPR@1e-3 =  8.92 dB
+  L=1 ACO_bipolar  PAPR trung binh =  8.29 dB, PAPR@1e-3 = 12.30 dB
+  L=1 ACO          PAPR trung binh = 11.30 dB, PAPR@1e-3 = 15.31 dB
+  L=4 DCO_bipolar  PAPR trung binh =  9.73 dB, PAPR@1e-3 = 13.27 dB
+  L=4 DCO_biased   PAPR trung binh =  6.71 dB, PAPR@1e-3 =  9.24 dB
+  L=4 ACO_bipolar  PAPR trung binh =  9.07 dB, PAPR@1e-3 = 12.66 dB
+  L=4 ACO          PAPR trung binh = 12.08 dB, PAPR@1e-3 = 15.67 dB
+  L=4 DCO_biased_opt PAPR quang trung binh =  3.82 dB, @1e-3 =  5.10 dB
+  L=4 ACO_opt        PAPR quang trung binh =  8.52 dB, @1e-3 = 10.58 dB
+Elapsed time is 32.905941 seconds.

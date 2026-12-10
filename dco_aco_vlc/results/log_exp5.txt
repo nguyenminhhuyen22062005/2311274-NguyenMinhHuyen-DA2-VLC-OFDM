@@ -1,0 +1,10 @@
+
+===== EXP5: Summary =====
+  ACO   4-QAM  SE=0.444  bias=  NaN  Eb(elec)/N0 req: th 9.80 sim 9.81 | Eb(opt)/N0 req: th 4.83 sim 4.73 | BER@20dB=0.00e+00
+  ACO  16-QAM  SE=0.889  bias=  NaN  Eb(elec)/N0 req: th 13.53 sim 13.55 | Eb(opt)/N0 req: th 8.56 sim 8.48 | BER@20dB=0.00e+00
+  ACO  64-QAM  SE=1.333  bias=  NaN  Eb(elec)/N0 req: th 17.78 sim 17.76 | Eb(opt)/N0 req: th 12.81 sim 12.84 | BER@20dB=4.17e-05
+  ACO 256-QAM  SE=1.778  bias=  NaN  Eb(elec)/N0 req: th 22.39 sim 22.42 | Eb(opt)/N0 req: th 17.42 sim 17.37 | BER@20dB=7.52e-03
+  DCO   4-QAM  SE=0.875  bias= 4.75  Eb(elec)/N0 req: th 13.38 sim 13.48 | Eb(opt)/N0 req: th 11.87 sim 11.86 | BER@20dB=1.29e-06
+  DCO  16-QAM  SE=1.750  bias= 7.25  Eb(elec)/N0 req: th 18.87 sim 18.95 | Eb(opt)/N0 req: th 18.00 sim 18.31 | BER@20dB=4.46e-04
+  DCO  64-QAM  SE=2.625  bias= 8.75  Eb(elec)/N0 req: th 24.41 sim 24.84 | Eb(opt)/N0 req: th 23.79 sim 24.29 | BER@20dB=1.80e-02
+Elapsed time is 11.319208 seconds.

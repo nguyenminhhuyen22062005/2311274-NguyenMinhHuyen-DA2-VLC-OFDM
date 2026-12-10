@@ -1,0 +1,344 @@
+
+===== EXP2: LED bandwidth =====
+  beta  | f3dB thuc te (chuan hoa) | |H| tai song mang cao nhat
+  0.05  |  0.050  |  -22.11 dB
+  0.10  |  0.101  |  -16.15 dB
+  0.20  |  0.207  |  -10.33 dB
+  0.30  |  0.325  |  -7.14 dB
+  0.50  |  0.670  |  -3.66 dB
+  1.00  |  Inf  |  -0.75 dB
+  ACO beta=0.050 Eb/N0=20 dB  BER sim=1.602e-01  th=1.675e-01
+  ACO beta=0.075 Eb/N0=20 dB  BER sim=9.709e-02  th=9.780e-02
+  ACO beta=0.100 Eb/N0=20 dB  BER sim=6.037e-02  th=5.990e-02
+  ACO beta=0.150 Eb/N0=20 dB  BER sim=2.191e-02  th=2.167e-02
+  ACO beta=0.200 Eb/N0=20 dB  BER sim=7.156e-03  th=7.053e-03
+  ACO beta=0.300 Eb/N0=20 dB  BER sim=5.391e-04  th=5.772e-04
+  ACO beta=0.500 Eb/N0=20 dB  BER sim=2.967e-06  th=3.046e-06
+  ACO beta=0.700 Eb/N0=20 dB  BER sim=0.000e+00  th=4.037e-08
+  ACO beta=1.000 Eb/N0=20 dB  BER sim=0.000e+00  th=9.130e-10
+  ACO beta=2.000 Eb/N0=20 dB  BER sim=0.000e+00  th=1.029e-10
+  ACO beta=  Inf Eb/N0=20 dB  BER sim=0.000e+00  th=9.524e-11
+  DCO beta=0.050 Eb/N0=20 dB  BER sim=2.474e-01  th=2.760e-01
+  DCO beta=0.075 Eb/N0=20 dB  BER sim=1.774e-01  th=1.873e-01
+  DCO beta=0.100 Eb/N0=20 dB  BER sim=1.307e-01  th=1.338e-01
+  DCO beta=0.150 Eb/N0=20 dB  BER sim=7.562e-02  th=7.532e-02
+  DCO beta=0.200 Eb/N0=20 dB  BER sim=4.483e-02  th=4.444e-02
+  DCO beta=0.300 Eb/N0=20 dB  BER sim=1.598e-02  th=1.609e-02
+  DCO beta=0.500 Eb/N0=20 dB  BER sim=3.433e-03  th=3.010e-03
+  DCO beta=0.700 Eb/N0=20 dB  BER sim=1.091e-03  th=1.078e-03
+  DCO beta=1.000 Eb/N0=20 dB  BER sim=7.341e-04  th=5.404e-04
+  DCO beta=2.000 Eb/N0=20 dB  BER sim=5.694e-04  th=3.717e-04
+  DCO beta=  Inf Eb/N0=20 dB  BER sim=5.218e-04  th=3.659e-04
+  ACO beta=0.050 Eb/N0=26 dB  BER sim=5.976e-02  th=5.865e-02
+  ACO beta=0.075 Eb/N0=26 dB  BER sim=1.991e-02  th=2.030e-02
+  ACO beta=0.100 Eb/N0=26 dB  BER sim=5.922e-03  th=6.034e-03
+  ACO beta=0.150 Eb/N0=26 dB  BER sim=2.865e-04  th=3.250e-04
+  ACO beta=0.200 Eb/N0=26 dB  BER sim=8.900e-06  th=9.325e-06
+  ACO beta=0.300 Eb/N0=26 dB  BER sim=0.000e+00  th=1.723e-09
+  ACO beta=0.500 Eb/N0=26 dB  BER sim=0.000e+00  th=6.029e-18
+  ACO beta=0.700 Eb/N0=26 dB  BER sim=0.000e+00  th=2.726e-25
+  ACO beta=1.000 Eb/N0=26 dB  BER sim=0.000e+00  th=3.672e-32
+  ACO beta=2.000 Eb/N0=26 dB  BER sim=0.000e+00  th=8.559e-37
+  ACO beta=  Inf Eb/N0=26 dB  BER sim=0.000e+00  th=6.210e-37
+  DCO beta=0.050 Eb/N0=26 dB  BER sim=1.267e-01  th=1.307e-01
+  DCO beta=0.075 Eb/N0=26 dB  BER sim=7.133e-02  th=7.133e-02
+  DCO beta=0.100 Eb/N0=26 dB  BER sim=4.006e-02  th=3.991e-02
+  DCO beta=0.150 Eb/N0=26 dB  BER sim=1.166e-02  th=1.189e-02
+  DCO beta=0.200 Eb/N0=26 dB  BER sim=3.647e-03  th=3.409e-03
+  DCO beta=0.300 Eb/N0=26 dB  BER sim=4.960e-04  th=3.194e-04
+  DCO beta=0.500 Eb/N0=26 dB  BER sim=7.077e-05  th=1.098e-05
+  DCO beta=0.700 Eb/N0=26 dB  BER sim=3.098e-05  th=2.085e-06
+  DCO beta=1.000 Eb/N0=26 dB  BER sim=2.863e-05  th=8.215e-07
+  DCO beta=2.000 Eb/N0=26 dB  BER sim=2.416e-05  th=5.293e-07
+  DCO beta=  Inf Eb/N0=26 dB  BER sim=2.698e-05  th=5.201e-07
+  ACO M=16 beta=0.1  Eb/N0=  0.0 dB  BER=4.073e-01 (52132 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  1.0 dB  BER=3.983e-01 (50978 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  2.0 dB  BER=3.892e-01 (49817 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  3.0 dB  BER=3.711e-01 (47502 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  4.0 dB  BER=3.563e-01 (45610 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  5.0 dB  BER=3.432e-01 (43927 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  6.0 dB  BER=3.288e-01 (42087 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  7.0 dB  BER=3.073e-01 (39332 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  8.0 dB  BER=2.895e-01 (37053 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0=  9.0 dB  BER=2.697e-01 (34520 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 10.0 dB  BER=2.509e-01 (32113 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 11.0 dB  BER=2.282e-01 (29207 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 12.0 dB  BER=2.055e-01 (26299 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 13.0 dB  BER=1.853e-01 (23719 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 14.0 dB  BER=1.634e-01 (20912 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 15.0 dB  BER=1.440e-01 (18429 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 16.0 dB  BER=1.243e-01 (15915 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 17.0 dB  BER=1.056e-01 (13512 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 18.0 dB  BER=8.896e-02 (11387 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 19.0 dB  BER=7.478e-02 (9572 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 20.0 dB  BER=5.985e-02 (7661 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 21.0 dB  BER=4.592e-02 (5878 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 22.0 dB  BER=3.534e-02 (4523 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 23.0 dB  BER=2.454e-02 (3141 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 24.0 dB  BER=1.702e-02 (2179 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 25.0 dB  BER=1.050e-02 (1344 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 26.0 dB  BER=6.109e-03 (782 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 27.0 dB  BER=3.078e-03 (394 loi/128000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 28.0 dB  BER=1.195e-03 (306 loi/256000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 29.0 dB  BER=5.059e-04 (259 loi/512000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 30.0 dB  BER=1.428e-04 (201 loi/1408000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 31.0 dB  BER=3.670e-05 (202 loi/5504000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 32.0 dB  BER=6.428e-06 (65 loi/10112000 bit)
+  ACO M=16 beta=0.1  Eb/N0= 33.0 dB  BER=4.945e-07 (5 loi/10112000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  0.0 dB  BER=3.543e-01 (45344 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  1.0 dB  BER=3.364e-01 (43061 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  2.0 dB  BER=3.160e-01 (40442 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  3.0 dB  BER=2.973e-01 (38052 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  4.0 dB  BER=2.762e-01 (35360 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  5.0 dB  BER=2.522e-01 (32288 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  6.0 dB  BER=2.323e-01 (29736 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  7.0 dB  BER=2.080e-01 (26629 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  8.0 dB  BER=1.816e-01 (23251 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0=  9.0 dB  BER=1.612e-01 (20632 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 10.0 dB  BER=1.393e-01 (17824 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 11.0 dB  BER=1.194e-01 (15282 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 12.0 dB  BER=9.952e-02 (12738 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 13.0 dB  BER=8.074e-02 (10335 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 14.0 dB  BER=6.639e-02 (8498 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 15.0 dB  BER=5.183e-02 (6634 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 16.0 dB  BER=3.837e-02 (4911 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 17.0 dB  BER=2.872e-02 (3676 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 18.0 dB  BER=1.759e-02 (2252 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 19.0 dB  BER=1.207e-02 (1545 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 20.0 dB  BER=7.188e-03 (920 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 21.0 dB  BER=3.484e-03 (446 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 22.0 dB  BER=1.609e-03 (206 loi/128000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 23.0 dB  BER=6.797e-04 (261 loi/384000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 24.0 dB  BER=2.158e-04 (221 loi/1024000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 25.0 dB  BER=4.779e-05 (208 loi/4352000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 26.0 dB  BER=8.604e-06 (87 loi/10112000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 27.0 dB  BER=1.483e-06 (15 loi/10112000 bit)
+  ACO M=16 beta=0.2  Eb/N0= 28.0 dB  BER=0.000e+00 (0 loi/10112000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  0.0 dB  BER=2.627e-01 (33624 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  1.0 dB  BER=2.371e-01 (30352 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  2.0 dB  BER=2.139e-01 (27378 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  3.0 dB  BER=1.895e-01 (24260 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  4.0 dB  BER=1.657e-01 (21211 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  5.0 dB  BER=1.422e-01 (18204 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  6.0 dB  BER=1.196e-01 (15303 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  7.0 dB  BER=9.989e-02 (12786 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  8.0 dB  BER=7.923e-02 (10142 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0=  9.0 dB  BER=6.178e-02 (7908 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 10.0 dB  BER=4.395e-02 (5626 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 11.0 dB  BER=3.182e-02 (4073 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 12.0 dB  BER=1.910e-02 (2445 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 13.0 dB  BER=1.165e-02 (1491 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 14.0 dB  BER=6.313e-03 (808 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 15.0 dB  BER=3.281e-03 (420 loi/128000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 16.0 dB  BER=1.187e-03 (304 loi/256000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 17.0 dB  BER=4.062e-04 (208 loi/512000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 18.0 dB  BER=1.138e-04 (204 loi/1792000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 19.0 dB  BER=2.441e-05 (200 loi/8192000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 20.0 dB  BER=3.165e-06 (32 loi/10112000 bit)
+  ACO M=16 beta=0.5  Eb/N0= 21.0 dB  BER=1.978e-07 (2 loi/10112000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  0.0 dB  BER=2.102e-01 (26906 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  1.0 dB  BER=1.873e-01 (23970 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  2.0 dB  BER=1.629e-01 (20847 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  3.0 dB  BER=1.418e-01 (18151 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  4.0 dB  BER=1.188e-01 (15210 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  5.0 dB  BER=9.763e-02 (12497 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  6.0 dB  BER=7.755e-02 (9926 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  7.0 dB  BER=5.872e-02 (7516 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  8.0 dB  BER=4.171e-02 (5339 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0=  9.0 dB  BER=2.830e-02 (3623 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 10.0 dB  BER=1.737e-02 (2223 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 11.0 dB  BER=9.234e-03 (1182 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 12.0 dB  BER=4.195e-03 (537 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 13.0 dB  BER=1.680e-03 (215 loi/128000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 14.0 dB  BER=6.380e-04 (245 loi/384000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 15.0 dB  BER=1.499e-04 (211 loi/1408000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 16.0 dB  BER=2.617e-05 (201 loi/7680000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 17.0 dB  BER=2.275e-06 (23 loi/10112000 bit)
+  ACO M=16 beta=Inf  Eb/N0= 18.0 dB  BER=2.967e-07 (3 loi/10112000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  0.0 dB  BER=4.471e-01 (112674 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  1.0 dB  BER=4.404e-01 (110974 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  2.0 dB  BER=4.326e-01 (109026 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  3.0 dB  BER=4.244e-01 (106950 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  4.0 dB  BER=4.119e-01 (103804 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  5.0 dB  BER=4.040e-01 (101811 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  6.0 dB  BER=3.893e-01 (98116 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  7.0 dB  BER=3.766e-01 (94903 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  8.0 dB  BER=3.627e-01 (91390 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0=  9.0 dB  BER=3.463e-01 (87271 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 10.0 dB  BER=3.319e-01 (83640 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 11.0 dB  BER=3.159e-01 (79607 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 12.0 dB  BER=2.953e-01 (74404 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 13.0 dB  BER=2.753e-01 (69378 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 14.0 dB  BER=2.555e-01 (64378 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 15.0 dB  BER=2.335e-01 (58850 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 16.0 dB  BER=2.135e-01 (53813 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 17.0 dB  BER=1.902e-01 (47931 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 18.0 dB  BER=1.688e-01 (42536 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 19.0 dB  BER=1.499e-01 (37768 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 20.0 dB  BER=1.310e-01 (33000 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 21.0 dB  BER=1.120e-01 (28213 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 22.0 dB  BER=9.550e-02 (24066 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 23.0 dB  BER=7.912e-02 (19937 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 24.0 dB  BER=6.443e-02 (16237 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 25.0 dB  BER=5.211e-02 (13131 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 26.0 dB  BER=3.992e-02 (10060 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 27.0 dB  BER=2.946e-02 (7425 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 28.0 dB  BER=2.049e-02 (5164 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 29.0 dB  BER=1.400e-02 (3528 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 30.0 dB  BER=8.968e-03 (2260 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 31.0 dB  BER=5.008e-03 (1262 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 32.0 dB  BER=3.067e-03 (773 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 33.0 dB  BER=1.631e-03 (411 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 34.0 dB  BER=9.286e-04 (234 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 35.0 dB  BER=3.704e-04 (280 loi/756000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 36.0 dB  BER=2.113e-04 (213 loi/1008000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 37.0 dB  BER=1.230e-04 (217 loi/1764000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 38.0 dB  BER=6.349e-05 (208 loi/3276000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 39.0 dB  BER=3.340e-05 (202 loi/6048000 bit)
+  DCO M=16 bias=7dB beta=0.1  Eb/N0= 40.0 dB  BER=2.585e-05 (215 loi/8316000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  0.0 dB  BER=4.139e-01 (104310 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  1.0 dB  BER=4.011e-01 (101080 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  2.0 dB  BER=3.882e-01 (97824 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  3.0 dB  BER=3.729e-01 (93978 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  4.0 dB  BER=3.587e-01 (90399 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  5.0 dB  BER=3.414e-01 (86039 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  6.0 dB  BER=3.231e-01 (81428 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  7.0 dB  BER=3.013e-01 (75936 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  8.0 dB  BER=2.805e-01 (70689 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0=  9.0 dB  BER=2.595e-01 (65397 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 10.0 dB  BER=2.361e-01 (59495 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 11.0 dB  BER=2.119e-01 (53389 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 12.0 dB  BER=1.902e-01 (47934 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 13.0 dB  BER=1.672e-01 (42129 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 14.0 dB  BER=1.466e-01 (36941 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 15.0 dB  BER=1.253e-01 (31584 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 16.0 dB  BER=1.055e-01 (26590 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 17.0 dB  BER=8.838e-02 (22271 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 18.0 dB  BER=7.115e-02 (17929 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 19.0 dB  BER=5.789e-02 (14588 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 20.0 dB  BER=4.358e-02 (10981 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 21.0 dB  BER=3.326e-02 (8382 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 22.0 dB  BER=2.346e-02 (5913 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 23.0 dB  BER=1.640e-02 (4134 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 24.0 dB  BER=9.960e-03 (2510 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 25.0 dB  BER=6.337e-03 (1597 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 26.0 dB  BER=3.679e-03 (927 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 27.0 dB  BER=1.885e-03 (475 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 28.0 dB  BER=9.087e-04 (229 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 29.0 dB  BER=4.504e-04 (227 loi/504000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 30.0 dB  BER=2.712e-04 (205 loi/756000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 31.0 dB  BER=1.293e-04 (228 loi/1764000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 32.0 dB  BER=7.215e-05 (200 loi/2772000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 33.0 dB  BER=4.286e-05 (216 loi/5040000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 34.0 dB  BER=3.312e-05 (217 loi/6552000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 35.0 dB  BER=1.825e-05 (184 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 36.0 dB  BER=1.558e-05 (157 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 37.0 dB  BER=1.151e-05 (116 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 38.0 dB  BER=1.190e-05 (120 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 39.0 dB  BER=9.722e-06 (98 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.2  Eb/N0= 40.0 dB  BER=1.280e-05 (129 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  0.0 dB  BER=3.550e-01 (89459 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  1.0 dB  BER=3.366e-01 (84827 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  2.0 dB  BER=3.146e-01 (79273 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  3.0 dB  BER=2.930e-01 (73833 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  4.0 dB  BER=2.669e-01 (67271 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  5.0 dB  BER=2.417e-01 (60916 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  6.0 dB  BER=2.196e-01 (55342 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  7.0 dB  BER=1.940e-01 (48883 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  8.0 dB  BER=1.717e-01 (43277 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0=  9.0 dB  BER=1.475e-01 (37161 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 10.0 dB  BER=1.285e-01 (32386 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 11.0 dB  BER=1.061e-01 (26744 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 12.0 dB  BER=8.596e-02 (21662 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 13.0 dB  BER=6.753e-02 (17018 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 14.0 dB  BER=5.080e-02 (12801 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 15.0 dB  BER=3.695e-02 (9311 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 16.0 dB  BER=2.652e-02 (6683 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 17.0 dB  BER=1.684e-02 (4244 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 18.0 dB  BER=1.058e-02 (2667 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 19.0 dB  BER=5.591e-03 (1409 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 20.0 dB  BER=3.052e-03 (769 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 21.0 dB  BER=1.472e-03 (371 loi/252000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 22.0 dB  BER=7.619e-04 (384 loi/504000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 23.0 dB  BER=3.995e-04 (302 loi/756000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 24.0 dB  BER=1.746e-04 (220 loi/1260000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 25.0 dB  BER=1.086e-04 (219 loi/2016000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 26.0 dB  BER=6.319e-05 (207 loi/3276000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 27.0 dB  BER=5.060e-05 (204 loi/4032000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 28.0 dB  BER=2.336e-05 (206 loi/8820000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 29.0 dB  BER=2.177e-05 (203 loi/9324000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 30.0 dB  BER=1.657e-05 (167 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 31.0 dB  BER=1.577e-05 (159 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 32.0 dB  BER=6.845e-06 (69 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 33.0 dB  BER=8.929e-06 (90 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 34.0 dB  BER=8.829e-06 (89 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 35.0 dB  BER=7.937e-06 (80 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 36.0 dB  BER=9.127e-06 (92 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 37.0 dB  BER=5.456e-06 (55 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 38.0 dB  BER=6.052e-06 (61 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 39.0 dB  BER=4.960e-06 (50 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=0.5  Eb/N0= 40.0 dB  BER=6.151e-06 (62 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  0.0 dB  BER=3.149e-01 (79362 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  1.0 dB  BER=2.932e-01 (73897 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  2.0 dB  BER=2.679e-01 (67515 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  3.0 dB  BER=2.419e-01 (60961 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  4.0 dB  BER=2.174e-01 (54788 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  5.0 dB  BER=1.948e-01 (49080 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  6.0 dB  BER=1.697e-01 (42769 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  7.0 dB  BER=1.474e-01 (37141 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  8.0 dB  BER=1.259e-01 (31737 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0=  9.0 dB  BER=1.053e-01 (26527 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 10.0 dB  BER=8.473e-02 (21353 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 11.0 dB  BER=6.574e-02 (16566 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 12.0 dB  BER=4.982e-02 (12555 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 13.0 dB  BER=3.523e-02 (8878 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 14.0 dB  BER=2.264e-02 (5706 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 15.0 dB  BER=1.463e-02 (3688 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 16.0 dB  BER=8.329e-03 (2099 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 17.0 dB  BER=4.567e-03 (1151 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 18.0 dB  BER=2.425e-03 (611 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 19.0 dB  BER=1.036e-03 (261 loi/252000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 20.0 dB  BER=5.714e-04 (288 loi/504000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 21.0 dB  BER=2.923e-04 (221 loi/756000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 22.0 dB  BER=1.409e-04 (213 loi/1512000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 23.0 dB  BER=1.076e-04 (217 loi/2016000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 24.0 dB  BER=5.344e-05 (202 loi/3780000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 25.0 dB  BER=4.739e-05 (203 loi/4284000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 26.0 dB  BER=1.815e-05 (183 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 27.0 dB  BER=2.751e-05 (208 loi/7560000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 28.0 dB  BER=1.776e-05 (179 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 29.0 dB  BER=1.448e-05 (146 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 30.0 dB  BER=8.532e-06 (86 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 31.0 dB  BER=9.722e-06 (98 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 32.0 dB  BER=8.631e-06 (87 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 33.0 dB  BER=6.845e-06 (69 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 34.0 dB  BER=9.425e-06 (95 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 35.0 dB  BER=6.548e-06 (66 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 36.0 dB  BER=4.167e-06 (42 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 37.0 dB  BER=5.456e-06 (55 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 38.0 dB  BER=2.579e-06 (26 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 39.0 dB  BER=6.746e-06 (68 loi/10080000 bit)
+  DCO M=16 bias=7dB beta=Inf  Eb/N0= 40.0 dB  BER=8.333e-06 (84 loi/10080000 bit)
+  ACO beta=0.050  SNR yeu cau: th=34.31 dB, sim=34.31 dB
+  ACO beta=0.075  SNR yeu cau: th=30.81 dB, sim=30.76 dB
+  ACO beta=0.100  SNR yeu cau: th=28.35 dB, sim=28.36 dB
+  ACO beta=0.150  SNR yeu cau: th=24.94 dB, sim=25.02 dB
+  ACO beta=0.200  SNR yeu cau: th=22.58 dB, sim=22.60 dB
+  ACO beta=0.300  SNR yeu cau: th=19.46 dB, sim=19.39 dB
+  ACO beta=0.500  SNR yeu cau: th=16.19 dB, sim=16.13 dB
+  ACO beta=0.700  SNR yeu cau: th=14.76 dB, sim=14.71 dB
+  ACO beta=1.000  SNR yeu cau: th=13.95 dB, sim=13.96 dB
+  ACO beta=2.000  SNR yeu cau: th=13.55 dB, sim=13.63 dB
+  ACO beta=  Inf  SNR yeu cau: th=13.53 dB, sim=13.53 dB
+  DCO beta=0.050  SNR yeu cau: th=39.46 dB, sim=39.65 dB
+  DCO beta=0.075  SNR yeu cau: th=35.96 dB, sim=36.06 dB
+  DCO beta=0.100  SNR yeu cau: th=33.50 dB, sim=33.69 dB
+  DCO beta=0.150  SNR yeu cau: th=30.09 dB, sim=30.42 dB
+  DCO beta=0.200  SNR yeu cau: th=27.75 dB, sim=27.89 dB
+  DCO beta=0.300  SNR yeu cau: th=24.65 dB, sim=24.97 dB
+  DCO beta=0.500  SNR yeu cau: th=21.46 dB, sim=22.03 dB
+  DCO beta=0.700  SNR yeu cau: th=20.09 dB, sim=20.32 dB
+  DCO beta=1.000  SNR yeu cau: th=19.31 dB, sim=19.43 dB
+  DCO beta=2.000  SNR yeu cau: th=18.92 dB, sim=18.99 dB
+  DCO beta=  Inf  SNR yeu cau: th=18.90 dB, sim=19.25 dB
+Elapsed time is 57.239278 seconds.
