@@ -124,11 +124,11 @@ Hình 2.1 và 3.1 là sơ đồ khối, được vẽ trực tiếp trong file W
 - `results/params.json`: tham số mô phỏng, định nghĩa SNR, bias, β và môi trường chạy. Giá trị `null` nghĩa là Inf.
 - `figures_matlab/*.png`: hình xuất bằng `make_figures.m`.
 
-## 8. Môi trường đã chạy
+## 8. Môi trường và nguồn dữ liệu
 
-- Mô phỏng Monte Carlo trong `results/*.csv`, lần chạy đầu: GNU Octave 8.4 trên Linux 64-bit, seed 2026. Lần chạy này do trợ lý AI Claude thực hiện trong môi trường máy chủ của công cụ, không phải trên máy cá nhân của sinh viên.
-- Kiểm tra `quick_test.m` và vẽ toàn bộ hình: sinh viên tự chạy trên MATLAB Online R2026b, phiên bản 26.2.0.3386108.
-- Thí nghiệm 6 `exp6_bias_sweep.m`: sinh viên tự chạy trên MATLAB Online R2026b ngày 14/11/2026.
+Ngày 10/12/2026, tôi trực tiếp chạy lại các thí nghiệm 1–5 trên MATLAB Online R2026b Update 2 với seed 2026. Tôi giữ kết quả thí nghiệm 6 đã chạy ngày 14/11/2026 và dùng `run_all_experiments('figures')` để xuất lại dữ liệu MAT, JSON và 18 hình từ bộ kết quả này.
+
+Các tệp `results/log_exp1.txt` đến `results/log_exp5.txt` ghi lại thông số, kết quả và thời gian chạy từng thí nghiệm. Phiên bản MATLAB và các tham số mặc định nằm trong `results/params.json`.
 
 ## 9. Cấu trúc thư mục
 
@@ -148,7 +148,7 @@ Báo cáo giữa kỳ và tài liệu bổ sung dạng PDF nằm trong thư mụ
 
 ## 10. Nhật ký thực hiện
 
-Đồ án được thực hiện với sự hỗ trợ của trợ lý AI Claude trong việc phân tích codebase, viết code mô phỏng, chạy thử và soạn báo cáo. Sinh viên đặt yêu cầu, chạy kiểm tra trên MATLAB, rà soát kết quả và cách diễn đạt. Code được viết và lưu trên máy từ giữa tháng 10; repo GitHub được tạo ngày 10/11/2026 theo yêu cầu nộp của giảng viên, nên các commit đầu tiên tập trung vào ngày này.
+Tôi sử dụng AI để hỗ trợ phân tích mã nguồn, viết mã mô phỏng, chạy thử trên GNU Octave và soạn thảo báo cáo.
 
 | Ngày | Công việc |
 |---|---|
@@ -159,3 +159,6 @@ Báo cáo giữa kỳ và tài liệu bổ sung dạng PDF nằm trong thư mụ
 | 09/11/2026 | Rà soát báo cáo: sửa cách diễn đạt PAPR, BER khi không có lỗi, phạm vi sai lệch mô phỏng và giải tích, bias tối ưu theo giải tích, SNR quang quy ước, quy ước hiệu suất phổ; vẽ lại sơ đồ khối bằng Word |
 | 10/11/2026 | Tạo repo GitHub từ fork SamuelDSR/VLC; thêm `run_all_experiments.m`, xuất kết quả ra MAT và JSON, viết README đầy đủ; viết tài liệu bổ sung về nguồn gốc số liệu |
 | 14/11/2026 | Đưa báo cáo giữa kỳ và tài liệu bổ sung lên thư mục `docs/`; viết thí nghiệm 6 quét DC bias bằng mô phỏng quanh mức tối ưu giải tích; sinh viên chạy thí nghiệm 6 và vẽ lại toàn bộ hình trên MATLAB Online R2026b, ảnh chụp màn hình lưu ở `docs/minh_chung` |
+| 25/11/2026 | Bổ sung hình tham khảo từ bài báo của Zenhom và cộng sự. |
+| 28/11/2026 | Vẽ lại hình quét DC bias trên MATLAB Online và kiểm tra vị trí chú thích. |
+| 10/12/2026 | Tôi chạy lại exp1–exp5, lưu 5 tệp log, xuất 15 bảng dữ liệu sang MAT và vẽ lại 18 hình. |
