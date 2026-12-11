@@ -2,7 +2,7 @@ function run_all_experiments(mode)
 %RUN_ALL_EXPERIMENTS  Chay lai toan bo thi nghiem va sinh lai hinh, bang.
 %
 %   run_all_experiments            % mac dinh 'full'
-%   run_all_experiments('full')    % kiem tra + 6 thi nghiem + xuat MAT/JSON + ve hinh (40 den 60 phut)
+%   run_all_experiments('full')    % kiem tra + 6 thi nghiem (kem exp2_led_eqse) + xuat MAT/JSON + ve hinh (40 den 60 phut)
 %   run_all_experiments('figures') % chi xuat MAT/JSON va ve lai hinh tu results/*.csv co san (khoang 1 phut)
 %   run_all_experiments('quick')   % chi chay quick_test de kiem tra chuong trinh (khoang 1 phut)
 %
@@ -26,6 +26,7 @@ switch lower(mode)
         quick_test;
         exp1_ber_vs_snr;
         exp2_led_bandwidth;
+        exp2_led_eqse;
         exp3_dc_bias;
         exp4_papr;
         exp5_summary;
