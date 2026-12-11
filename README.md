@@ -15,7 +15,7 @@ Code gốc không chạy được trên MATLAB hiện tại và có nhiều lỗ
 ## 2. Cài đặt
 
 - MATLAB R2016b trở lên, không cần Communications Toolbox. Đã chạy thử trên MATLAB Online R2026b.
-- Hoặc GNU Octave 7 trở lên. Đã chạy toàn bộ trên GNU Octave 8.4.
+- Hoặc GNU Octave 7 trở lên. Trong giai đoạn phát triển, exp1 đến exp5 đã được chạy thử trên GNU Octave 8.4.
 - Không cần cài thêm gói nào.
 
 ```bash
@@ -32,10 +32,10 @@ Trong MATLAB, chọn `dco_aco_vlc` làm Current Folder:
 | Lệnh | Việc làm | Thời gian |
 |---|---|---|
 | `run_all_experiments('quick')` | Chạy `quick_test.m`: kiểm tra QAM, tín hiệu thực và không âm, BER mô phỏng khớp giải tích, chuẩn hóa SNR | khoảng 1 phút |
-| `run_all_experiments('figures')` | Từ `results/*.csv` có sẵn: xuất MAT và JSON, vẽ lại toàn bộ 17 hình của báo cáo | khoảng 1 phút |
-| `run_all_experiments('full')` hoặc `run_all_experiments` | Chạy kiểm tra, 5 thí nghiệm, xuất MAT và JSON, vẽ hình | 40 đến 60 phút |
+| `run_all_experiments('figures')` | Từ `results/*.csv` có sẵn: xuất MAT và JSON, vẽ lại toàn bộ 18 hình của báo cáo | khoảng 1 phút |
+| `run_all_experiments('full')` hoặc `run_all_experiments` | Chạy kiểm tra, 6 thí nghiệm và khảo sát bổ sung `exp2_led_eqse`, xuất MAT và JSON, vẽ hình | 40 đến 60 phút |
 
-Chạy riêng từng thí nghiệm: `exp1_ber_vs_snr`, `exp2_led_bandwidth`, `exp3_dc_bias`, `exp4_papr`, `exp5_summary`, `exp6_bias_sweep`.
+Chạy riêng từng thí nghiệm: `exp1_ber_vs_snr`, `exp2_led_bandwidth`, `exp3_dc_bias`, `exp4_papr`, `exp5_summary`, `exp6_bias_sweep`, và khảo sát bổ sung của thí nghiệm 2 `exp2_led_eqse`.
 
 Thử một cấu hình tùy ý:
 
@@ -99,20 +99,21 @@ Phần thêm mới:
 |---|---|---|---|
 | Hình 2.2 đến 2.5 | `make_figures.m` tự tính | | `fig_subcarriers`, `fig_waveforms`, `fig_dco_bias_pdf`, `fig_aco_spectrum` |
 | Hình 2.6 | `exp2_led_bandwidth.m` | `exp2_led_response` | `r4_led_response` |
-| Hình 4.1, Bảng 4.1 | `exp1_ber_vs_snr.m` | `exp1_ber_elec` | `r1_ber_elec` |
+| Hình 4.1, Bảng 4.1, Bảng 3.6 | `exp1_ber_vs_snr.m` | `exp1_ber_elec` | `r1_ber_elec` |
 | Hình 4.2 | `exp1_ber_vs_snr.m` | `exp1_ber_opt` | `r2_ber_opt` |
 | Hình 4.3 | `exp1_ber_vs_snr.m` | `exp1_ber_eqse` | `r3_ber_eqse` |
 | Hình 4.4 | `exp3_dc_bias.m` | `exp3_ber_curves` | `r8_ber_bias_curves` |
 | Hình 4.5 | `exp3_dc_bias.m` | `exp3_ber_vs_bias` | `r9_ber_vs_bias` |
 | Hình 4.6, Bảng 4.2 | `exp3_dc_bias.m` | `exp3_penalty` | `r10_bias_penalty` |
 | Hình 4.7 | `exp3_dc_bias.m` | `exp3_clip_top` | `r11_clip_top` |
-| Hình 4.8 | `exp2_led_bandwidth.m` | `exp2_ber_vs_beta` | `r5_ber_vs_beta` |
-| Hình 4.9 | `exp2_led_bandwidth.m` | `exp2_ber_curves` | `r6_ber_curves_led` |
-| Hình 4.10, Bảng 4.3 | `exp2_led_bandwidth.m` | `exp2_penalty` | `r7_led_penalty` |
-| Hình 4.11, Bảng 4.4 | `exp4_papr.m` | `exp4_papr_ccdf`, `exp4_papr_stats` | `r12_papr` |
-| Hình 4.12, Bảng 4.5 | `exp5_summary.m` | `exp5_summary` | `r13_snr_vs_se` |
-| Bảng 3.6, Phụ lục B | `quick_test.m` | in ra Command Window | |
-| Thí nghiệm 6, bổ sung sau báo cáo giữa kỳ | `exp6_bias_sweep.m` | `exp6_bias_sweep` | `r14_bias_sweep` |
+| Hình 4.8 | `exp6_bias_sweep.m` | `exp6_bias_sweep` | `r14_bias_sweep` |
+| Hình 4.9 | `exp2_led_bandwidth.m` | `exp2_ber_vs_beta` | `r5_ber_vs_beta` |
+| Hình 4.10 | `exp2_led_bandwidth.m` | `exp2_ber_curves` | `r6_ber_curves_led` |
+| Hình 4.11, Bảng 4.3 | `exp2_led_bandwidth.m` | `exp2_penalty` | `r7_led_penalty` |
+| Bảng 4.4 | `exp2_led_eqse.m` | `exp2_led_eqse` | |
+| Hình 4.12, Bảng 4.5 | `exp4_papr.m` | `exp4_papr_ccdf`, `exp4_papr_stats` | `r12_papr` |
+| Hình 4.13, Bảng 4.6 | `exp5_summary.m` | `exp5_summary` | `r13_snr_vs_se` |
+| Bảng B.1, Phụ lục B | `quick_test.m` | in ra Command Window | |
 
 Hình 2.1 và 3.1 là sơ đồ khối, được vẽ trực tiếp trong file Word của báo cáo.
 
@@ -128,7 +129,11 @@ Hình 2.1 và 3.1 là sơ đồ khối, được vẽ trực tiếp trong file W
 
 Ngày 10/12/2026, tôi trực tiếp chạy lại các thí nghiệm 1–5 trên MATLAB Online R2026b Update 2 với seed 2026. Tôi giữ kết quả thí nghiệm 6 đã chạy ngày 14/11/2026 và dùng `run_all_experiments('figures')` để xuất lại dữ liệu MAT, JSON và 18 hình từ bộ kết quả này.
 
-Các tệp `results/log_exp1.txt` đến `results/log_exp5.txt` ghi lại thông số, kết quả và thời gian chạy từng thí nghiệm. Phiên bản MATLAB và các tham số mặc định nằm trong `results/params.json`.
+Ngày 11/12/2026, tôi chạy khảo sát bổ sung `exp2_led_eqse.m` trên MATLAB Online theo góp ý của giảng viên: penalty do băng thông LED khi hai hệ thống có hiệu suất phổ gần bằng nhau, cùng băng thông −3 dB thực của bộ lọc LED theo β.
+
+Các tệp `results/log_exp1.txt` đến `results/log_exp5.txt` và `results/log_exp2_led_eqse.txt` ghi lại thông số, kết quả và thời gian chạy. Phiên bản MATLAB và các tham số mặc định nằm trong `results/params.json`.
+
+Trong giai đoạn phát triển mã, công cụ AI đã chạy thử thí nghiệm 1 đến 5 trên GNU Octave 8.4. Các kết quả đó chỉ dùng để kiểm tra mã; toàn bộ số liệu, bảng và hình trong báo cáo cuối kỳ lấy từ các lần chạy MATLAB Online nêu trên.
 
 ## 9. Cấu trúc thư mục
 
@@ -136,15 +141,16 @@ Các tệp `results/log_exp1.txt` đến `results/log_exp5.txt` ghi lại thông
 dco_aco_vlc/
 ├── run_all_experiments.m   chạy toàn bộ, tham số 'full', 'figures', 'quick'
 ├── quick_test.m            kiểm tra nhanh
-├── exp1_ber_vs_snr.m … exp5_summary.m
-├── make_figures.m          vẽ 17 hình của báo cáo
+├── exp1_ber_vs_snr.m … exp6_bias_sweep.m
+├── exp2_led_eqse.m         khảo sát bổ sung của thí nghiệm 2
+├── make_figures.m          vẽ 18 hình của báo cáo
 ├── init_sim.m              đường dẫn, seed
 ├── lib/                    các hàm mô phỏng, giải tích, xuất kết quả, vẽ hình
 ├── results/                CSV, MAT, JSON
 └── figures_matlab/         PNG
 ```
 
-Báo cáo giữa kỳ và tài liệu bổ sung dạng PDF nằm trong thư mục `docs/` ở thư mục gốc của repo.
+Báo cáo giữa kỳ, báo cáo cuối kỳ và tài liệu bổ sung nằm trong thư mục `docs/` ở thư mục gốc của repo.
 
 ## 10. Nhật ký thực hiện
 
@@ -152,7 +158,7 @@ Tôi sử dụng AI để hỗ trợ phân tích mã nguồn, viết mã mô ph�
 
 | Ngày | Công việc |
 |---|---|
-| 16/10/2026 | Nhận đề tài, phân tích codebase SamuelDSR/VLC, phát hiện 9 lỗi; viết lại khung mô phỏng chung cho DCO và ACO, mô hình LED bậc một, chuẩn hóa công suất, mô hình giải tích Bussgang; chạy 5 thí nghiệm, lưu kết quả CSV; soạn báo cáo bản đầu |
+| 16/10/2026 | Nhận đề tài, phân tích codebase SamuelDSR/VLC, phát hiện 9 lỗi; viết lại khung mô phỏng chung cho DCO và ACO, mô hình LED bậc một, chuẩn hóa công suất, mô hình giải tích Bussgang; chạy thử 5 thí nghiệm trên GNU Octave; soạn báo cáo bản đầu |
 | 19/10/2026 | Viết `make_figures.m` để vẽ toàn bộ hình bằng MATLAB; bổ sung tài liệu tham khảo, mục đối chiếu với các công trình đã công bố |
 | 20/10/2026 | Sinh viên chạy `quick_test.m` và `make_figures.m` trên MATLAB Online R2026b, kết quả khớp lý thuyết; đưa hình MATLAB và ảnh minh chứng vào báo cáo |
 | 22/10/2026 | Tìm hiểu ý nghĩa các công thức, logic mô phỏng và những gì mỗi thí nghiệm chứng minh |
@@ -162,3 +168,4 @@ Tôi sử dụng AI để hỗ trợ phân tích mã nguồn, viết mã mô ph�
 | 25/11/2026 | Bổ sung hình tham khảo từ bài báo của Zenhom và cộng sự. |
 | 28/11/2026 | Vẽ lại hình quét DC bias trên MATLAB Online và kiểm tra vị trí chú thích. |
 | 10/12/2026 | Tôi chạy lại exp1–exp5, lưu 5 tệp log, xuất 15 bảng dữ liệu sang MAT và vẽ lại 18 hình. |
+| 11/12/2026 | Nhận góp ý của giảng viên; viết và chạy `exp2_led_eqse.m` trên MATLAB Online; kiểm tra băng thông −3 dB thực của bộ lọc LED; cập nhật toàn bộ số liệu báo cáo theo kết quả MATLAB. |
