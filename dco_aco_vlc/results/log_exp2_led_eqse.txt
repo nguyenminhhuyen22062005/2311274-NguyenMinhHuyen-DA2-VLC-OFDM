@@ -1,0 +1,25 @@
+pair 1 dco M=4 beta=Inf required=13.37 penalty=0.00 dB
+pair 1 dco M=4 beta=1 required=13.83 penalty=0.46 dB
+pair 1 dco M=4 beta=0.5 required=15.99 penalty=2.62 dB
+pair 1 dco M=4 beta=0.3 required=19.30 penalty=5.92 dB
+pair 1 dco M=4 beta=0.2 required=22.26 penalty=8.88 dB
+pair 1 dco M=4 beta=0.1 required=28.05 penalty=14.68 dB
+pair 1 aco M=16 beta=Inf required=13.51 penalty=0.00 dB
+pair 1 aco M=16 beta=1 required=13.93 penalty=0.42 dB
+pair 1 aco M=16 beta=0.5 required=16.11 penalty=2.60 dB
+pair 1 aco M=16 beta=0.3 required=19.43 penalty=5.92 dB
+pair 1 aco M=16 beta=0.2 required=22.61 penalty=9.10 dB
+pair 1 aco M=16 beta=0.1 required=28.30 penalty=14.78 dB
+pair 2 dco M=16 beta=Inf required=19.20 penalty=0.00 dB
+pair 2 dco M=16 beta=1 required=19.57 penalty=0.37 dB
+pair 2 dco M=16 beta=0.5 required=21.70 penalty=2.50 dB
+pair 2 dco M=16 beta=0.3 required=24.84 penalty=5.64 dB
+pair 2 dco M=16 beta=0.2 required=27.84 penalty=8.64 dB
+pair 2 dco M=16 beta=0.1 required=33.60 penalty=14.40 dB
+pair 2 aco M=256 beta=Inf required=22.37 penalty=0.00 dB
+pair 2 aco M=256 beta=1 required=22.74 penalty=0.38 dB
+pair 2 aco M=256 beta=0.5 required=25.03 penalty=2.66 dB
+pair 2 aco M=256 beta=0.3 required=28.20 penalty=5.83 dB
+pair 2 aco M=256 beta=0.2 required=31.40 penalty=9.03 dB
+pair 2 aco M=256 beta=0.1 required=37.16 penalty=14.79 dB
+Elapsed time is 14.281476 seconds.
